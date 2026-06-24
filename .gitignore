@@ -1,0 +1,18 @@
+# Parquets pesados — no al repo (usar Git LFS si se necesitan versionar)
+data/raw/*.parquet
+data/processed/*.parquet
+exploracion/*.parquet
+
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db

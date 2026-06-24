@@ -1,0 +1,259 @@
+nohup: no se tendrá en cuenta la entrada
+  20/4191 días | lote actual: 32378 registros
+  40/4191 días | lote actual: 65027 registros
+  60/4191 días | lote actual: 97862 registros
+  80/4191 días | lote actual: 130712 registros
+  >>> Volcado a disco: 147106 registros liberados de RAM
+  100/4191 días | lote actual: 16329 registros
+  120/4191 días | lote actual: 49224 registros
+  140/4191 días | lote actual: 82197 registros
+  160/4191 días | lote actual: 115128 registros
+  180/4191 días | lote actual: 148135 registros
+  >>> Volcado a disco: 148135 registros liberados de RAM
+  200/4191 días | lote actual: 33218 registros
+  220/4191 días | lote actual: 66469 registros
+  240/4191 días | lote actual: 99816 registros
+  260/4191 días | lote actual: 133415 registros
+  >>> Volcado a disco: 150213 registros liberados de RAM
+  280/4191 días | lote actual: 16860 registros
+  300/4191 días | lote actual: 50735 registros
+  320/4191 días | lote actual: 84488 registros
+  340/4191 días | lote actual: 118329 registros
+  360/4191 días | lote actual: 152435 registros
+  >>> Volcado a disco: 152435 registros liberados de RAM
+  380/4191 días | lote actual: 33933 registros
+  400/4191 días | lote actual: 68311 registros
+  420/4191 días | lote actual: 102957 registros
+  440/4191 días | lote actual: 137835 registros
+  >>> Volcado a disco: 155260 registros liberados de RAM
+  460/4191 días | lote actual: 17242 registros
+  480/4191 días | lote actual: 52195 registros
+  500/4191 días | lote actual: 87021 registros
+  520/4191 días | lote actual: 121869 registros
+  540/4191 días | lote actual: 156674 registros
+  >>> Volcado a disco: 156674 registros liberados de RAM
+  560/4191 días | lote actual: 34682 registros
+  580/4191 días | lote actual: 69317 registros
+  600/4191 días | lote actual: 104089 registros
+  620/4191 días | lote actual: 138810 registros
+  >>> Volcado a disco: 156129 registros liberados de RAM
+  640/4191 días | lote actual: 17265 registros
+  660/4191 días | lote actual: 52417 registros
+  680/4191 días | lote actual: 87232 registros
+  700/4191 días | lote actual: 122235 registros
+  720/4191 días | lote actual: 157491 registros
+  >>> Volcado a disco: 157491 registros liberados de RAM
+  740/4191 días | lote actual: 35192 registros
+  760/4191 días | lote actual: 70340 registros
+  780/4191 días | lote actual: 105659 registros
+  800/4191 días | lote actual: 140796 registros
+  >>> Volcado a disco: 158422 registros liberados de RAM
+  820/4191 días | lote actual: 17727 registros
+  840/4191 días | lote actual: 53266 registros
+  860/4191 días | lote actual: 88799 registros
+  880/4191 días | lote actual: 124429 registros
+  900/4191 días | lote actual: 160287 registros
+  >>> Volcado a disco: 160287 registros liberados de RAM
+  920/4191 días | lote actual: 35858 registros
+  940/4191 días | lote actual: 71693 registros
+  960/4191 días | lote actual: 107599 registros
+  980/4191 días | lote actual: 143150 registros
+  >>> Volcado a disco: 161229 registros liberados de RAM
+  1000/4191 días | lote actual: 18031 registros
+  1020/4191 días | lote actual: 54288 registros
+  1040/4191 días | lote actual: 90346 registros
+  1060/4191 días | lote actual: 126680 registros
+  1080/4191 días | lote actual: 162573 registros
+  >>> Volcado a disco: 162573 registros liberados de RAM
+  1100/4191 días | lote actual: 35854 registros
+  1120/4191 días | lote actual: 72095 registros
+  1140/4191 días | lote actual: 108138 registros
+  1160/4191 días | lote actual: 144408 registros
+  >>> Volcado a disco: 162469 registros liberados de RAM
+  1180/4191 días | lote actual: 18029 registros
+  1200/4191 días | lote actual: 54355 registros
+  1220/4191 días | lote actual: 90889 registros
+  1240/4191 días | lote actual: 127583 registros
+  1260/4191 días | lote actual: 164193 registros
+  >>> Volcado a disco: 164193 registros liberados de RAM
+  1280/4191 días | lote actual: 36480 registros
+  1300/4191 días | lote actual: 72428 registros
+  1320/4191 días | lote actual: 108633 registros
+  1340/4191 días | lote actual: 144808 registros
+  >>> Volcado a disco: 163174 registros liberados de RAM
+  1360/4191 días | lote actual: 18251 registros
+  1380/4191 días | lote actual: 54900 registros
+  1400/4191 días | lote actual: 91808 registros
+  1420/4191 días | lote actual: 128543 registros
+  1440/4191 días | lote actual: 165563 registros
+  >>> Volcado a disco: 165563 registros liberados de RAM
+  1460/4191 días | lote actual: 36852 registros
+  1480/4191 días | lote actual: 73829 registros
+  1500/4191 días | lote actual: 110788 registros
+  1520/4191 días | lote actual: 147804 registros
+  >>> Volcado a disco: 166309 registros liberados de RAM
+  1540/4191 días | lote actual: 18483 registros
+  1560/4191 días | lote actual: 55471 registros
+  1580/4191 días | lote actual: 92793 registros
+  1600/4191 días | lote actual: 129949 registros
+  1620/4191 días | lote actual: 167071 registros
+  >>> Volcado a disco: 167071 registros liberados de RAM
+  1640/4191 días | lote actual: 37455 registros
+  1660/4191 días | lote actual: 74725 registros
+  1680/4191 días | lote actual: 111969 registros
+  1700/4191 días | lote actual: 149076 registros
+  >>> Volcado a disco: 167518 registros liberados de RAM
+  1720/4191 días | lote actual: 18605 registros
+  1740/4191 días | lote actual: 56002 registros
+  1760/4191 días | lote actual: 93302 registros
+  1780/4191 días | lote actual: 130526 registros
+  1800/4191 días | lote actual: 167794 registros
+  >>> Volcado a disco: 167794 registros liberados de RAM
+  1820/4191 días | lote actual: 37064 registros
+  1840/4191 días | lote actual: 74527 registros
+  1860/4191 días | lote actual: 111990 registros
+  1880/4191 días | lote actual: 149605 registros
+  >>> Volcado a disco: 168329 registros liberados de RAM
+  1900/4191 días | lote actual: 19023 registros
+  1920/4191 días | lote actual: 56756 registros
+  1940/4191 días | lote actual: 93968 registros
+  1960/4191 días | lote actual: 131479 registros
+  1980/4191 días | lote actual: 168416 registros
+  >>> Volcado a disco: 168416 registros liberados de RAM
+  2000/4191 días | lote actual: 37558 registros
+  2020/4191 días | lote actual: 75322 registros
+  2040/4191 días | lote actual: 112485 registros
+  2060/4191 días | lote actual: 149832 registros
+  >>> Volcado a disco: 168403 registros liberados de RAM
+  2080/4191 días | lote actual: 18856 registros
+  2100/4191 días | lote actual: 56612 registros
+  2120/4191 días | lote actual: 94423 registros
+  2140/4191 días | lote actual: 132001 registros
+  2160/4191 días | lote actual: 169738 registros
+  >>> Volcado a disco: 169738 registros liberados de RAM
+  2180/4191 días | lote actual: 38140 registros
+  2200/4191 días | lote actual: 76085 registros
+  2220/4191 días | lote actual: 114367 registros
+  2240/4191 días | lote actual: 152853 registros
+  >>> Volcado a disco: 172312 registros liberados de RAM
+  2260/4191 días | lote actual: 19494 registros
+  2280/4191 días | lote actual: 58362 registros
+  2300/4191 días | lote actual: 96838 registros
+  2320/4191 días | lote actual: 135550 registros
+  2340/4191 días | lote actual: 174374 registros
+  >>> Volcado a disco: 174374 registros liberados de RAM
+  2360/4191 días | lote actual: 38881 registros
+  2380/4191 días | lote actual: 77629 registros
+  2400/4191 días | lote actual: 116484 registros
+  2420/4191 días | lote actual: 155222 registros
+  >>> Volcado a disco: 174358 registros liberados de RAM
+  2440/4191 días | lote actual: 19201 registros
+  2460/4191 días | lote actual: 58091 registros
+  2480/4191 días | lote actual: 97356 registros
+  2500/4191 días | lote actual: 136638 registros
+  2520/4191 días | lote actual: 175504 registros
+  >>> Volcado a disco: 175504 registros liberados de RAM
+  2540/4191 días | lote actual: 39073 registros
+  2560/4191 días | lote actual: 77561 registros
+  2580/4191 días | lote actual: 116897 registros
+  2600/4191 días | lote actual: 156422 registros
+  >>> Volcado a disco: 176188 registros liberados de RAM
+  2620/4191 días | lote actual: 19693 registros
+  2640/4191 días | lote actual: 59513 registros
+  2660/4191 días | lote actual: 99616 registros
+  2680/4191 días | lote actual: 139823 registros
+  2700/4191 días | lote actual: 180281 registros
+  >>> Volcado a disco: 180281 registros liberados de RAM
+  2720/4191 días | lote actual: 40501 registros
+  2740/4191 días | lote actual: 80935 registros
+  2760/4191 días | lote actual: 121322 registros
+  2780/4191 días | lote actual: 161627 registros
+  >>> Volcado a disco: 181795 registros liberados de RAM
+  2800/4191 días | lote actual: 20101 registros
+  2820/4191 días | lote actual: 60292 registros
+  2840/4191 días | lote actual: 100587 registros
+  2860/4191 días | lote actual: 140991 registros
+  2880/4191 días | lote actual: 181339 registros
+  >>> Volcado a disco: 181339 registros liberados de RAM
+  2900/4191 días | lote actual: 40677 registros
+  2920/4191 días | lote actual: 81302 registros
+  2940/4191 días | lote actual: 121726 registros
+  2960/4191 días | lote actual: 161981 registros
+  >>> Volcado a disco: 182318 registros liberados de RAM
+  2980/4191 días | lote actual: 20269 registros
+  3000/4191 días | lote actual: 60753 registros
+  3020/4191 días | lote actual: 101270 registros
+  3040/4191 días | lote actual: 141606 registros
+  3060/4191 días | lote actual: 182385 registros
+  >>> Volcado a disco: 182385 registros liberados de RAM
+  3080/4191 días | lote actual: 40547 registros
+  3100/4191 días | lote actual: 80999 registros
+  3120/4191 días | lote actual: 121489 registros
+  3140/4191 días | lote actual: 162384 registros
+  >>> Volcado a disco: 182987 registros liberados de RAM
+  3160/4191 días | lote actual: 20401 registros
+  3180/4191 días | lote actual: 61268 registros
+  3200/4191 días | lote actual: 102229 registros
+  3220/4191 días | lote actual: 143132 registros
+  3240/4191 días | lote actual: 183884 registros
+  >>> Volcado a disco: 183884 registros liberados de RAM
+  3260/4191 días | lote actual: 40908 registros
+  3280/4191 días | lote actual: 81831 registros
+  3300/4191 días | lote actual: 122377 registros
+  3320/4191 días | lote actual: 163080 registros
+  >>> Volcado a disco: 183660 registros liberados de RAM
+  3340/4191 días | lote actual: 20591 registros
+  3360/4191 días | lote actual: 61527 registros
+  3380/4191 días | lote actual: 102553 registros
+  3400/4191 días | lote actual: 143765 registros
+  3420/4191 días | lote actual: 184927 registros
+  >>> Volcado a disco: 184927 registros liberados de RAM
+  3440/4191 días | lote actual: 41160 registros
+  3460/4191 días | lote actual: 82500 registros
+  3480/4191 días | lote actual: 123727 registros
+  3500/4191 días | lote actual: 164519 registros
+  >>> Volcado a disco: 184976 registros liberados de RAM
+  3520/4191 días | lote actual: 20566 registros
+  3540/4191 días | lote actual: 61572 registros
+  3560/4191 días | lote actual: 102834 registros
+  3580/4191 días | lote actual: 144093 registros
+  3600/4191 días | lote actual: 185241 registros
+  >>> Volcado a disco: 185241 registros liberados de RAM
+  3620/4191 días | lote actual: 41352 registros
+  3640/4191 días | lote actual: 80452 registros
+  3660/4191 días | lote actual: 121507 registros
+  3680/4191 días | lote actual: 163267 registros
+  >>> Volcado a disco: 183940 registros liberados de RAM
+  3700/4191 días | lote actual: 20604 registros
+  3720/4191 días | lote actual: 61902 registros
+  3740/4191 días | lote actual: 103523 registros
+  3760/4191 días | lote actual: 145119 registros
+  3780/4191 días | lote actual: 186575 registros
+  >>> Volcado a disco: 186575 registros liberados de RAM
+  3800/4191 días | lote actual: 37268 registros
+  3820/4191 días | lote actual: 78160 registros
+  3840/4191 días | lote actual: 119428 registros
+  3860/4191 días | lote actual: 160414 registros
+  >>> Volcado a disco: 180802 registros liberados de RAM
+  3880/4191 días | lote actual: 20474 registros
+  3900/4191 días | lote actual: 61296 registros
+  3920/4191 días | lote actual: 102254 registros
+  3940/4191 días | lote actual: 143544 registros
+  3960/4191 días | lote actual: 184740 registros
+  >>> Volcado a disco: 184740 registros liberados de RAM
+  3980/4191 días | lote actual: 41818 registros
+  4000/4191 días | lote actual: 83157 registros
+  4020/4191 días | lote actual: 124606 registros
+  4040/4191 días | lote actual: 165737 registros
+  >>> Volcado a disco: 186466 registros liberados de RAM
+  4060/4191 días | lote actual: 20807 registros
+  4080/4191 días | lote actual: 62409 registros
+  4100/4191 días | lote actual: 104717 registros
+  4120/4191 días | lote actual: 147067 registros
+  4140/4191 días | lote actual: 189228 registros
+  >>> Volcado a disco: 189228 registros liberados de RAM
+  4160/4191 días | lote actual: 42087 registros
+  4180/4191 días | lote actual: 84215 registros
+
+Total días procesados: 4191 | Errores: 0
+Guardado en: miteco_andalucia_2015_2026.parquet
