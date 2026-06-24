@@ -49,7 +49,7 @@ resultado = recomendar(df[df["ideess"] == ideess], df_brent, df_snapshot, ideess
 
 ## Despliegue en GitHub Pages
 
-La interfaz pública es un mapa Leaflet.js completamente estático alojado en `.githubPages/`.
+La interfaz pública es un mapa Leaflet.js completamente estático alojado en `docs/`.
 No hay servidor propio ni base de datos: toda la lógica de recomendación se pre-calcula en
 Python y se publica como JSON estático que el navegador solo lee y pinta.
 
@@ -57,14 +57,14 @@ Python y se publica como JSON estático que el navegador solo lee y pinta.
 
 1. Ir a **Settings → Pages** del repositorio
 2. Source: **Deploy from a branch**
-3. Branch: `main` | Folder: `/.githubPages`
+3. Branch: `main` | Folder: `/docs`
 4. Guardar — la URL pública aparece en unos segundos
 
 ### Actualización automática
 
 El workflow `.github/workflows/actualizar_datos.yml` ejecuta `src/pipeline_diario.py`
 cada día a las **6:00 UTC** vía cron de GitHub Actions. Genera tres archivos en
-`.githubPages/data/` y hace commit automático:
+`docs/data/` y hace commit automático:
 
 | Archivo | Contenido |
 |---------|-----------|

@@ -46,7 +46,7 @@ for _, row in clusters_validos.iterrows():
         }
     })
 
-with open("../.githubPages/data/estaciones.geojson", "w", encoding="utf-8") as f:
+with open("../docs/data/estaciones.geojson", "w", encoding="utf-8") as f:
     json.dump({"type": "FeatureCollection", "features": features_estaciones}, f, ensure_ascii=False)
 print(f"OK {len(features_estaciones)} estaciones exportadas")
 
@@ -92,7 +92,7 @@ for cluster_id, grupo in clusters_validos.groupby("cluster"):
         }
     })
 
-with open("../.githubPages/data/clusters.geojson", "w", encoding="utf-8") as f:
+with open("../docs/data/clusters.geojson", "w", encoding="utf-8") as f:
     json.dump({"type": "FeatureCollection", "features": features_clusters}, f, ensure_ascii=False)
 print(f"OK {len(features_clusters)} isobaras de cluster exportadas")
 
@@ -100,6 +100,6 @@ print(f"OK {len(features_clusters)} isobaras de cluster exportadas")
 tendencia_global = calcular_tendencia_brent(df_brent, fecha_actual)
 meta = {"fecha_actualizacion": str(fecha_actual.date()), "tendencia_brent": tendencia_global,
         "rango_precio_cluster": {"min": round(vmin, 3), "max": round(vmax, 3)}}
-with open("../.githubPages/data/meta.json", "w", encoding="utf-8") as f:
+with open("../docs/data/meta.json", "w", encoding="utf-8") as f:
     json.dump(meta, f, ensure_ascii=False)
 print("OK metadatos exportados")
