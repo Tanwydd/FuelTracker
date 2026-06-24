@@ -2,7 +2,7 @@
 import pandas as pd
 import json
 import sys
-from scipy.spatial import ConvexHull
+from shapely.geometry import MultiPoint
 sys.path.append(".")
 from recomendador import recomendar_v2, calcular_tendencia_brent
 
@@ -17,6 +17,17 @@ ultima_semana = df[(df["Fecha"] > fecha_min_semana) & (df["Fecha"] <= fecha_actu
 clusters_validos = snapshot[snapshot["cluster"] != -1]
 
 # === 1. GeoJSON de estaciones (puntos) ===
+
+# Estación más barata y más cara de cada cluster (para destacarlas en el mapa)
+cheapest_ideess = set(
+    clusters_validos.groupby("cluster")["precio_g95"].idxmin()
+    .map(lambda i: int(clusters_validos.loc[i, "ideess"]))
+)
+expensive_ideess = set(
+    clusters_validos.groupby("cluster")["precio_g95"].idxmax()
+    .map(lambda i: int(clusters_validos.loc[i, "ideess"]))
+)
+
 features_estaciones = []
 for _, row in clusters_validos.iterrows():
     ideess = row["ideess"]
@@ -43,6 +54,8 @@ for _, row in clusters_validos.iterrows():
             "percentil_cluster": detalle_geo["percentil_en_cluster"] if detalle_geo else None,
             "evolucion_g95": evolucion_g95,
             "evolucion_diesel": evolucion_diesel,
+            "es_barata_cluster": int(ideess) in cheapest_ideess,
+            "es_cara_cluster": int(ideess) in expensive_ideess,
         }
     })
 
@@ -50,12 +63,11 @@ with open("../docs/data/estaciones.geojson", "w", encoding="utf-8") as f:
     json.dump({"type": "FeatureCollection", "features": features_estaciones}, f, ensure_ascii=False)
 print(f"OK {len(features_estaciones)} estaciones exportadas")
 
-# === 2. GeoJSON de isobaras (envolventes de cluster) ===
+# === 2. GeoJSON de isobaras con bordes curvos (shapely buffer redondeado) ===
 precio_medio_cluster = clusters_validos.groupby("cluster")["precio_g95"].mean()
 vmin, vmax = precio_medio_cluster.min(), precio_medio_cluster.max()
 
 def precio_a_color(precio):
-    """Interpola verde->amarillo->rojo segun precio relativo dentro del rango."""
     t = (precio - vmin) / (vmax - vmin) if vmax > vmin else 0.5
     if t < 0.5:
         r = int(44 + (253 - 44) * (t * 2))
@@ -72,11 +84,11 @@ for cluster_id, grupo in clusters_validos.groupby("cluster"):
     if len(grupo) < 3:
         continue
 
-    puntos = grupo[["longitud", "latitud"]].values
     try:
-        hull = ConvexHull(puntos)
-        anillo = puntos[hull.vertices].tolist()
-        anillo.append(anillo[0])
+        # Buffer redondeado: expande el convex hull con esquinas curvas
+        geom = MultiPoint(list(zip(grupo["longitud"], grupo["latitud"])))
+        hull_suave = geom.convex_hull.buffer(0.04, resolution=16, join_style=1)
+        anillo = [[c[0], c[1]] for c in hull_suave.exterior.coords]
     except Exception:
         continue
 
