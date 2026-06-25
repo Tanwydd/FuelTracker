@@ -16,7 +16,7 @@ jobs:
           python-version: '3.11'
 
       - name: Instalar dependencias
-        run: pip install pandas requests yfinance scikit-learn scipy fastparquet shapely
+        run: pip install pandas requests yfinance scikit-learn scipy fastparquet shapely scikit-image
 
       - name: Ejecutar pipeline diario
         run: |
